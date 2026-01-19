@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "866490815817",
+    "project_id": "arshoppingapp-4768a",
+    "storage_bucket": "arshoppingapp-4768a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866490815817:android:a1fa48d5f5fa883b71b698",
+        "android_client_info": {
+          "package_name": "com.example.arshoppingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtr6nVVtSP0zpAtLC91CzpIzT-A70Se9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
